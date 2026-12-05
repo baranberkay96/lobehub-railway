@@ -1,6 +1,6 @@
-# LobeHub 2.3 AI Chat Workspace (Postgres, Redis, SearXNG, S3): composer spec
+# LobeHub AI Chat Workspace (Postgres, Redis, SearXNG, S3): composer spec
 
-Listing name: **LobeHub 2.3 AI Chat Workspace (Postgres, Redis, SearXNG, S3)**
+Listing name: **LobeHub AI Chat Workspace (Postgres, Redis, SearXNG, S3)**
 Description (74 chars): Multi-model AI chat with private login, knowledge base, web search, files.
 Category: AI/ML. Icon: `https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/lobe-chat.svg`
 Repository: `baranberkay96/lobehub-railway` (this folder is the repo root).

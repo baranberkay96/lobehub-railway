@@ -1,5 +1,5 @@
 {
-  "name": "LobeHub 2.3 AI Chat Workspace (Postgres, Redis, SearXNG, S3)",
+  "name": "LobeHub AI Chat Workspace (Postgres, Redis, SearXNG, S3)",
   "idSeed": "LobeHub 2.3 AI Chat Workspace (Postgres, Redis, SearXNG, S3)",
   "description": "Multi-model AI chat with private login, knowledge base, web search, files.",
   "category": "AI/ML",
